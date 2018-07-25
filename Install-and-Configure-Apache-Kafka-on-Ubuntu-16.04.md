@@ -6,7 +6,7 @@
 * sudo apt-get upgrade -y
 
 # Step 1: Download the code
-* [Download](https://www.apache.org/dyn/closer.cgi?path=/kafka/1.1.0/kafka_2.11-1.1.0.tgz) the 1.1.0 release and un-tar it.
+[Download](https://www.apache.org/dyn/closer.cgi?path=/kafka/1.1.0/kafka_2.11-1.1.0.tgz) the 1.1.0 release and un-tar it.
 * tar -xzf kafka_2.11-1.1.0.tgz
 * cd kafka_2.11-1.1.0
 
@@ -18,9 +18,11 @@ Kafka server:
 * bin/kafka-server-start.sh config/server.properties
 
 # Step 3: Create a topic
+
+Create test topic command:
 * bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test
 
-We can now see that topic if we run the list topic command:
+See that topic if we run the list topic command:
 * bin/kafka-topics.sh --list --zookeeper localhost:2181
 
 # Step 4: Send some messages
