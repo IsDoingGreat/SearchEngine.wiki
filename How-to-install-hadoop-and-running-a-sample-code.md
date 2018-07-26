@@ -6,4 +6,8 @@
 6. Hadoop requires that you set the path to Java, either as an environment variable or in the Hadoop configuration file. First open hadoop-env.sh: `sudo nano /usr/local/hadoop/etc/hadoop/hadoop-env.sh` and then add this to the file: `#export JAVA_HOME=${JAVA_HOME}
 export JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::")`
 7. Now you can run hadoop: `/usr/local/hadoop/bin/hadoop`
+8. now we can run a MapReduce program with hadoop. For so creat a directory via `mkdir ~/input` and then copy Hadoop's configuration files into it to use those files as our data `cp /usr/local/hadoop/etc/hadoop/*.xml ~/input`.
+And now we can run MapReduce via `/usr/local/hadoop/bin/hadoop jar /usr/local/hadoop/share/hadoop/mapreduce/hadoop-mapreduce-examples-3.0.3.jar grep ~/input ~/grep_example 'principal[.]*'
+`
  
+For more information you can see: https://www.digitalocean.com/community/tutorials/how-to-install-hadoop-in-stand-alone-mode-on-ubuntu-16-04
