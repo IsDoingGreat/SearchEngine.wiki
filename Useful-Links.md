@@ -1,4 +1,10 @@
-**Elastic Clustering:** https://stackoverflow.com/questions/32767323/elasticsearch-2-node-cluster-proper-setup
+**Elastic Clustering:**
+
+ https://stackoverflow.com/questions/32767323/elasticsearch-2-node-cluster-proper-setup
+
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-production-elasticsearch-cluster-on-ubuntu-14-04
+
 
 
 **Kafka and HBase Alongside each other:** http://hanishblogger.blogspot.com/2013/01/configuring-and-running-hbase-in-pseudo.html
