@@ -15,3 +15,8 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-production-elas
  https://gist.github.com/avinash-mishra/ca9c4944876e4dda977c0c38f64da000
 
 https://www.digitalocean.com/community/tutorials/how-to-install-apache-kafka-on-ubuntu-14-04
+
+
+**Spark Concepts:**
+
+https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf
