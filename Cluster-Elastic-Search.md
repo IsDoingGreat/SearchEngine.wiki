@@ -20,7 +20,7 @@ In addition you can set your node to have permission to store data use this comm
 
 `node.data: true`
 
-In last part, restart your Elasticsearch use this command:
+In last part, restart your Elasticsearch using this command:
 
 `sudo systemctl restart elasticsearch.services`
 
