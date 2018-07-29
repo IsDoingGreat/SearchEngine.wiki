@@ -21,5 +21,6 @@ https://www.digitalocean.com/community/tutorials/how-to-install-apache-kafka-on-
 
 https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf
 
-**Java simple consumer and producer**
+**Java simple consumer and producer:**
+
 https://dzone.com/articles/kafka-producer-and-consumer-example
