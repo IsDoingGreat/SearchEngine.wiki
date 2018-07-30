@@ -4,7 +4,7 @@ add following dependency to your maven:
     <groupId>org.elasticsearch.client</groupId>
     <artifactId>elasticsearch-rest-high-level-client</artifactId>
     <version>${elastic.version}</version> <!-- 6.3.2 -->
-/dependency>
+</dependency>
 ```
 
 
