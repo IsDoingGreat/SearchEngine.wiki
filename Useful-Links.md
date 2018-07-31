@@ -24,3 +24,7 @@ https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf
 **Java simple consumer and producer:**
 
 https://dzone.com/articles/kafka-producer-and-consumer-example
+
+
+**Hadoop Clustering**
+https://www.digitalocean.com/community/tutorials/how-to-spin-up-a-hadoop-cluster-with-digitalocean-droplets#prerequisites
