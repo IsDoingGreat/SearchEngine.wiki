@@ -27,4 +27,5 @@ https://dzone.com/articles/kafka-producer-and-consumer-example
 
 
 **Hadoop Clustering**
+
 https://www.digitalocean.com/community/tutorials/how-to-spin-up-a-hadoop-cluster-with-digitalocean-droplets#prerequisites
