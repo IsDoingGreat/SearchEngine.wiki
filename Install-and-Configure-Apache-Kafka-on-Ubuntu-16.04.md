@@ -27,7 +27,6 @@ See that topic if we run the list topic command:
 
 # Step 4: Send some messages
 * bin/kafka-console-producer.sh --broker-list localhost:9092 --topic test
-This is a message
 
 # Step 5: Start a consumer
 * bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic test --from-beginning
