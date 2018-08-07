@@ -33,5 +33,6 @@
 Warn that you do not need to create the HBase data directory. HBase will do this for you.
 
 6. Now it's done and you can run it via: `bin/start-hbase.sh`
+7. For stoping the HBase use `./bin/stop-hbase.sh` command
 7. To see the HBase Web UI use http://localhost:16010
 8. For running HBase shell: `./bin/hbase shell`
