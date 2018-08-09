@@ -21,6 +21,8 @@ https://www.digitalocean.com/community/tutorials/how-to-install-apache-kafka-on-
 
 https://www.usenix.org/system/files/conference/nsdi12/nsdi12-final138.pdf
 
+https://github.com/apache/hbase/blob/master/hbase-spark/src/main/java/org/apache/hadoop/hbase/spark/example/hbasecontext/JavaHBaseBulkLoadExample.java
+
 **Java simple consumer and producer:**
 
 https://dzone.com/articles/kafka-producer-and-consumer-example
